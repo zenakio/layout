@@ -1,5 +1,13 @@
 <main class="flex flex-col min-h-screen bg-cyan-200">
     <header class="mb-10 text-center md:text-left">
-        <h2 class="text-3x1 font-extrabold">Tecnologias Frontend</h2>
+        <h2 class="mt-3 text-3xl font-extrabold text-slate-900 ml-6">Tecnologias Frontend</h2>
+        <p class="mt-3 text-lg text-slate-700 ml-6">Aprenda as principais tecnologias frontend e desenvolva aplicações web modernas e responsivas. </p>
     </header>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 ml-6">
+        <article *ngFor="let item of requisicao">
+            <div>
+                <span>{{ item.tecnologia }}</span>
+            </div>
+        </article>
+    </div>
 </main>
