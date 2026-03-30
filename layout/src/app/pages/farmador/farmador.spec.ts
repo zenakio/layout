@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Farmdor } from './farmdor';
+import { Farmdor } from './farmador';
 
 describe('Farmdor', () => {
   let component: Farmdor;
